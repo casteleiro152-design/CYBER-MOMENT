@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CyberMomentsPreset>
+  <PARAMETERS>
+    <PARAM id="inGain" value="0.0"/>
+    <PARAM id="outGain" value="0.0"/>
+    <PARAM id="smoothMs" value="6.0"/>
+    <PARAM id="muteDry" value="0"/>
+  </PARAMETERS>
+  <CyberMomentsData>
+    <Words/>
+    <VolumeNodes>
+      <Node t="0.0" db="0.0"/>
+      <Node t="1.0" db="0.0"/>
+    </VolumeNodes>
+  </CyberMomentsData>
+</CyberMomentsPreset>
